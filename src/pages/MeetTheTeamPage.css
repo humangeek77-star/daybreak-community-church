@@ -1,0 +1,204 @@
+/* ==========================================================================
+   MEET THE TEAM PAGE — Bespoke Magazine Editorial Profiles
+   Oversized Masthead + Quick-Jump Index -> 3 Alternating Full-Width Pastor
+   Spreads (Full Bios Visible Directly, Zero Duplicate Cards!) -> Values Band
+   ========================================================================== */
+
+.team-masthead {
+  padding: 68px 0 48px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.team-masthead-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 44px;
+  align-items: end;
+}
+
+.team-display-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5vw, 4.3rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  margin-top: 12px;
+  color: var(--navy-deep);
+}
+
+.team-masthead-sub {
+  font-size: 1.03rem;
+  color: var(--ink-soft);
+  line-height: 1.68;
+}
+
+.team-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.team-jump-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--navy);
+  transition: color 0.2s ease;
+}
+
+.team-jump-link:hover {
+  color: var(--accent);
+}
+
+.team-jump-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent);
+}
+
+/* Alternating Full-Width Editorial Pastor Profiles */
+.team-profiles-section {
+  padding: 24px 0 40px;
+}
+
+.team-profile-spread {
+  display: grid;
+  grid-template-columns: 0.92fr 1.15fr;
+  gap: 64px;
+  align-items: center;
+  padding: 68px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.team-profile-spread:last-child {
+  border-bottom: none;
+}
+
+.team-profile-spread.reverse .team-profile-photo {
+  order: 2;
+}
+
+.team-profile-photo {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  aspect-ratio: 4 / 4.35;
+  box-shadow: var(--shadow-lg);
+  background: var(--bg-alt);
+}
+
+.team-profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.team-profile-index {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.team-profile-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 500;
+  line-height: 1.04;
+  color: var(--navy-deep);
+  margin-bottom: 6px;
+}
+
+.team-profile-role {
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 22px;
+}
+
+.team-profile-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.45rem;
+  line-height: 1.35;
+  color: var(--navy);
+  padding-left: 20px;
+  border-left: 3px solid var(--accent);
+  margin-bottom: 22px;
+}
+
+.team-profile-bio {
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+
+.team-profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px 0 26px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+/* Values Band */
+.team-values-band {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  padding: 80px 0;
+}
+
+.team-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  margin-top: 34px;
+}
+
+.team-value-item {
+  border-top: 2.5px solid var(--accent);
+  padding-top: 20px;
+}
+
+.team-value-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.team-value-item h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: var(--navy-deep);
+}
+
+@media (max-width: 960px) {
+  .team-masthead-grid,
+  .team-profile-spread,
+  .team-values-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .team-profile-spread.reverse .team-profile-photo {
+    order: 0;
+  }
+}

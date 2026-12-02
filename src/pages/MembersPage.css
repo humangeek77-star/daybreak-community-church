@@ -1,0 +1,229 @@
+/* ==========================================================================
+   MEMBERS PAGE — Interactive Two-Pane Workspace Dashboard
+   Top Portal Bar -> Sticky Left Sidebar Rail (Filters + Bulletins + Login) +
+   Right Clean Horizontal Ministry Rows + Connected Mission Stepper
+   ========================================================================== */
+
+.members-topbar {
+  padding: 44px 0 36px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.members-topbar-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.members-display-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.2vw, 3.3rem);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  margin-top: 8px;
+  color: var(--navy-deep);
+}
+
+.members-workspace {
+  padding: 48px 0 92px;
+}
+
+.members-workspace-grid {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 44px;
+  align-items: start;
+}
+
+/* Left Sticky Sidebar Rail */
+.members-rail {
+  position: sticky;
+  top: calc(var(--nav-height) + 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.members-rail-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+
+.members-rail-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.members-nav-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.members-nav-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  text-align: left;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.members-nav-item:hover {
+  background: var(--bg);
+  color: var(--navy);
+}
+
+.members-nav-item.active {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+}
+
+.members-count-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+.members-bulletin-row {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.members-bulletin-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Right Main Directory Stream (Clean Horizontal Rows, No Cards!) */
+.members-pane-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--navy);
+}
+
+.members-list-row {
+  display: grid;
+  grid-template-columns: 145px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 12px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.18s ease;
+}
+
+.members-list-row:hover {
+  background: var(--surface);
+}
+
+.members-schedule-col {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--navy);
+}
+
+.members-tag {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+/* Connected 4-Step Mission Stepper */
+.members-stepper-section {
+  margin-top: 64px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.members-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 28px;
+  position: relative;
+}
+
+.members-step-node {
+  padding-top: 18px;
+  border-top: 2px solid var(--accent);
+}
+
+.members-step-node:nth-child(2) {
+  border-top-color: var(--secondary);
+}
+
+.members-step-node:nth-child(3) {
+  border-top-color: var(--accent-container);
+}
+
+.members-step-node:nth-child(4) {
+  border-top-color: var(--secondary);
+}
+
+/* Serving Ledger */
+.members-serve-ledger {
+  margin-top: 64px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.members-serve-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 980px) {
+  .members-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+  .members-rail {
+    position: static;
+  }
+  .members-stepper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .members-list-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .members-stepper {
+    grid-template-columns: 1fr;
+  }
+}

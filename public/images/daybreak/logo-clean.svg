@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Daybreak Community Church">
+  <defs>
+    <path id="topArc" d="M 33 100 A 67 67 0 1 1 167 100" />
+    <path id="bottomArc" d="M 21 100 A 79 79 0 0 0 179 100" />
+  </defs>
+
+  <!-- Deep Navy Circular Badge -->
+  <circle cx="100" cy="100" r="97" fill="#1F3B6D" stroke="rgba(255,255,255,0.22)" stroke-width="2.5" />
+
+  <!-- Top Curved Text: DAYBREAK -->
+  <text
+    fill="#FFFFFF"
+    font-family="'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif"
+    font-size="19.5"
+    font-weight="800"
+    letter-spacing="4.2"
+  >
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">DAYBREAK</textPath>
+  </text>
+
+  <!-- Upper Intersecting Horizon Arcs -->
+  <path
+    d="M 55 69 Q 92 40 128 65"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 145 69 Q 108 40 72 65"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Center Bold Geometric D -->
+  <path
+    fill="#FFFFFF"
+    fill-rule="evenodd"
+    d="M 79 74 H 99.5 C 116.5 74 126.5 83.5 126.5 100 C 126.5 116.5 116.5 126 99.5 126 H 79 C 76.5 126 75 124.5 75 122 V 78 C 75 75.5 76.5 74 79 74 Z M 89.5 84.5 V 115.5 H 99 C 108.5 115.5 113.5 110 113.5 100 C 113.5 90 108.5 84.5 99 84.5 H 89.5 Z"
+  />
+
+  <!-- Lower Intersecting Horizon Arcs -->
+  <path
+    d="M 55 131 Q 92 160 128 135"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 145 131 Q 108 160 72 135"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Bottom Curved Text: COMMUNITY CHURCH -->
+  <text
+    fill="#FFFFFF"
+    font-family="'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif"
+    font-size="14.5"
+    font-weight="700"
+    letter-spacing="2.4"
+  >
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">COMMUNITY CHURCH</textPath>
+  </text>
+</svg>

@@ -1,0 +1,784 @@
+/* ==========================================================================
+   Daybreak Community Church — Clean Executive Home Page
+   Disciplined 6-chapter rhythm, generous whitespace, unified Daybreak palette
+   ========================================================================== */
+
+.home-page {
+  background: var(--bg);
+}
+
+/* --------------------------------------------------------------------------
+   1. Clean Live-Worship Hero + Slim Docked Service Strip
+   -------------------------------------------------------------------------- */
+.hm-hero-wrap {
+  position: relative;
+  background: var(--bg);
+}
+
+.hm-hero {
+  position: relative;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  padding: 84px 0 124px;
+  overflow: hidden;
+  background: #102446;
+}
+
+.hm-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hm-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.hm-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    96deg,
+    rgba(13, 29, 58, 0.93) 0%,
+    rgba(16, 36, 70, 0.8) 44%,
+    rgba(16, 36, 70, 0.36) 76%,
+    rgba(16, 36, 70, 0.22) 100%
+  );
+}
+
+.hm-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 610px;
+}
+
+.hm-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #f3c178;
+  margin-bottom: 16px;
+}
+
+.hm-hero-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.4vw, 3.65rem);
+  font-weight: 800;
+  line-height: 1.07;
+  letter-spacing: -0.028em;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.hm-hero-h1 span {
+  color: #f3c178;
+}
+
+.hm-hero-lead {
+  font-size: 1.06rem;
+  line-height: 1.68;
+  color: rgba(248, 247, 244, 0.88);
+  max-width: 530px;
+  margin-bottom: 30px;
+}
+
+.hm-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hm-btn-glass {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hm-btn-glass:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #ffffff;
+}
+
+/* Slim 4-Tile Docked Service Strip */
+.hm-strip-wrap {
+  position: relative;
+  z-index: 5;
+  margin-top: -54px;
+}
+
+.hm-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 14px 36px rgba(18, 38, 74, 0.1);
+  overflow: hidden;
+}
+
+.hm-strip-cell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 24px;
+  border-right: 1px solid var(--border-subtle);
+  transition: background-color 0.2s ease;
+  min-width: 0;
+}
+
+.hm-strip-cell:last-child {
+  border-right: none;
+}
+
+.hm-strip-cell:hover {
+  background: #f8f6f1;
+}
+
+.hm-strip-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(26, 54, 104, 0.08);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hm-strip-cell:hover .hm-strip-icon {
+  background: var(--navy);
+  color: #ffffff;
+}
+
+.hm-strip-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hm-strip-val {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.hm-strip-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Shared Section Rhythm & Headings
+   -------------------------------------------------------------------------- */
+.hm-sec {
+  padding: 96px 0;
+}
+
+.hm-sec-linen {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hm-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.022em;
+  color: var(--navy-deep);
+}
+
+.hm-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 38px;
+}
+
+/* --------------------------------------------------------------------------
+   2. Welcome & What to Expect (Clean 2-Column Editorial)
+   -------------------------------------------------------------------------- */
+.hm-welcome-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.hm-welcome-media {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hm-building-frame {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+}
+
+.hm-building-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hm-building-tag {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--navy-deep);
+  font-size: 0.76rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-xs);
+}
+
+/* Single Unified Pastor + Google Rating Trust Card */
+.hm-trust-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-xs);
+}
+
+.hm-trust-pastor {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.hm-trust-pastor img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border: 2px solid var(--bg-alt);
+}
+
+.hm-trust-quote {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  line-height: 1.3;
+}
+
+.hm-trust-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.hm-inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hm-inline-link:hover {
+  text-decoration: underline;
+}
+
+.hm-trust-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-left: 16px;
+  border-left: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  text-align: right;
+  transition: opacity 0.2s ease;
+}
+
+.hm-trust-rating:hover {
+  opacity: 0.85;
+}
+
+.hm-trust-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: #d98218;
+  margin-bottom: 2px;
+}
+
+.hm-trust-rating strong {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+  line-height: 1.1;
+}
+
+.hm-trust-rating span:last-child {
+  font-size: 0.74rem;
+  color: var(--muted);
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+/* Right Column: 3 Clean Scannable Rows */
+.hm-expect-list {
+  margin-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.hm-expect-row {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: start;
+}
+
+.hm-expect-num {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--accent);
+  padding-top: 3px;
+}
+
+.hm-expect-row h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-bottom: 5px;
+}
+
+.hm-expect-row p {
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  line-height: 1.62;
+}
+
+.hm-welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.hm-text-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--navy);
+  transition: color 0.2s ease;
+}
+
+.hm-text-action:hover {
+  color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   3 & 5. Clean 3-Card Editorial Rows (Gatherings + Outreach)
+   -------------------------------------------------------------------------- */
+.hm-cards-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.hm-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.24s var(--ease-out), box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.hm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(26, 54, 104, 0.25);
+}
+
+.hm-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--bg-lowest);
+}
+
+.hm-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-out);
+}
+
+.hm-card:hover .hm-card-media img {
+  transform: scale(1.03);
+}
+
+.hm-card-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 11px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--navy-deep);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: var(--shadow-xs);
+}
+
+.hm-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--live-dot);
+}
+
+.hm-card-body {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.hm-card-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-bottom: 4px;
+}
+
+.hm-card-meta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.hm-card-body p {
+  font-size: 0.91rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.hm-card-foot {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.hm-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--navy);
+}
+
+.hm-card-link:hover {
+  color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   4. Deep Daybreak Navy Featured Online Service Band
+   -------------------------------------------------------------------------- */
+.hm-sermon-band {
+  background: linear-gradient(135deg, #162e59 0%, #0f2140 100%);
+  color: #f8f7f4;
+  padding: 88px 0;
+}
+
+.hm-sermon-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.95fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.hm-video-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: block;
+}
+
+.hm-video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.55s var(--ease-out);
+}
+
+.hm-video-card:hover img {
+  transform: scale(1.03);
+}
+
+.hm-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 33, 64, 0.04) 0%, rgba(15, 33, 64, 0.42) 100%);
+  display: grid;
+  place-items: center;
+}
+
+.hm-play-btn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  border: 3px solid rgba(255, 255, 255, 0.48);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.22s ease, background-color 0.22s ease;
+}
+
+.hm-video-card:hover .hm-play-btn {
+  transform: scale(1.07);
+  background: var(--accent-hover);
+}
+
+.hm-sermon-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.1vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.12;
+  color: #ffffff;
+  margin: 10px 0 14px;
+}
+
+.hm-sermon-lead {
+  color: rgba(248, 247, 244, 0.86);
+  font-size: 1rem;
+  line-height: 1.68;
+  margin-bottom: 26px;
+}
+
+.hm-sermon-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   5b. Quiet Single-Line Community & Sports Fellowship Strip
+   -------------------------------------------------------------------------- */
+.hm-fellowship-line {
+  margin-top: 32px;
+  padding: 22px 28px;
+  border-radius: 14px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hm-fellowship-kicker {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.hm-fellowship-text {
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  max-width: 740px;
+  line-height: 1.55;
+}
+
+.hm-fellowship-text strong {
+  color: var(--navy-deep);
+}
+
+/* --------------------------------------------------------------------------
+   6. Calm Centered Closing Invitation Band
+   -------------------------------------------------------------------------- */
+.hm-closing {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border-subtle);
+  padding: 88px 0;
+}
+
+.hm-closing-inner {
+  max-width: 760px;
+  text-align: center;
+}
+
+.hm-holiday-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--navy-deep);
+  font-size: 0.84rem;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.hm-holiday-pill svg:first-child {
+  color: var(--accent);
+}
+
+.hm-holiday-pill:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.hm-closing-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--navy-deep);
+}
+
+.hm-closing-sub {
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+  line-height: 1.68;
+  margin: 14px auto 30px;
+  max-width: 620px;
+}
+
+.hm-closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .hm-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hm-strip-cell:nth-child(2) {
+    border-right: none;
+  }
+
+  .hm-strip-cell:nth-child(1),
+  .hm-strip-cell:nth-child(2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .hm-welcome-grid,
+  .hm-sermon-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hm-cards-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-sec,
+  .hm-sermon-band,
+  .hm-closing {
+    padding: 68px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .hm-hero {
+    min-height: 500px;
+    padding: 64px 0 96px;
+  }
+
+  .hm-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hm-strip-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .hm-strip-cell:last-child {
+    border-bottom: none;
+  }
+
+  .hm-trust-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hm-trust-rating {
+    padding-left: 0;
+    padding-top: 12px;
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+  }
+}

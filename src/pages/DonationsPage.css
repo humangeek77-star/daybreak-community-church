@@ -1,0 +1,487 @@
+/* ==========================================================================
+   DONATIONS PAGE — CLEAN EXECUTIVE TWO-PANE GIVING ARCHITECTURE
+   Dignified Deep Daybreak Navy Editorial Top Band ->
+   Single Unified Two-Pane Giving Card (Clean Borderless Form + Live Receipt Summary) ->
+   Transparent Stewardship -> Other Ways to Give -> 2-Col FAQ
+   ========================================================================== */
+
+/* 1. Dignified Deep Navy Top Backdrop */
+.give-banner-wrap {
+  position: relative;
+  background: var(--bg);
+  padding-bottom: 84px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.give-banner-top {
+  background: linear-gradient(135deg, #162e59 0%, #0f2140 100%);
+  color: #ffffff;
+  padding: 64px 0 132px;
+  text-align: center;
+}
+
+.give-banner-inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.give-display-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.2vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin: 12px 0 14px;
+}
+
+.give-lead {
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: rgba(248, 247, 244, 0.84);
+}
+
+/* Unified Overlapping Two-Pane Giving Card */
+.give-card-shell {
+  max-width: 1020px;
+  margin: -92px auto 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.88fr);
+  overflow: hidden;
+  position: relative;
+  z-index: 4;
+}
+
+/* Left Pane: Calm, Uncluttered Input Flow */
+.give-form-pane {
+  min-width: 0;
+  padding: 40px 42px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Clean Underline Frequency Tabs (No Heavy Gray Box) */
+.give-freq-underline {
+  display: flex;
+  gap: 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 28px;
+}
+
+.give-freq-tab {
+  padding: 0 0 12px;
+  border: none;
+  border-bottom: 2.5px solid transparent;
+  margin-bottom: -1px;
+  background: transparent;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.give-freq-tab:hover {
+  color: var(--navy);
+}
+
+.give-freq-tab.active {
+  color: var(--navy-deep);
+  border-bottom-color: var(--accent);
+}
+
+/* Minimalist Bottom-Ruled Hero Amount Input */
+.give-amount-field {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 0 12px;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 18px;
+  cursor: text;
+  transition: border-color 0.2s ease;
+}
+
+.give-amount-field:focus-within {
+  border-bottom-color: var(--navy);
+}
+
+.give-currency-symbol {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.give-amount-input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--navy-deep);
+  line-height: 1.05;
+}
+
+.give-amount-input::placeholder {
+  color: rgba(111, 124, 143, 0.35);
+}
+
+.give-amount-input:focus {
+  outline: none;
+}
+
+.give-currency-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* Clean Pill Presets + Custom */
+.give-chips-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 7px;
+  margin-bottom: 28px;
+}
+
+.give-chip {
+  min-width: 0;
+  padding: 9px 4px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.16s ease;
+}
+
+.give-chip:hover {
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.give-chip.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+
+/* Borderless Clean Fee Toggle */
+.give-fee-clean {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 20px 0 28px;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.give-fee-clean input {
+  margin-top: 4px;
+  accent-color: var(--navy);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Right Pane: Live Gift Summary & Scripture (Soft Warm Linen) */
+.give-summary-pane {
+  min-width: 0;
+  background: #f5f3ee;
+  border-left: 1px solid var(--border);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.give-summary-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.give-summary-heading {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-bottom: 20px;
+}
+
+.give-receipt-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.give-receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  font-size: 0.9rem;
+}
+
+.give-receipt-row span:first-child {
+  color: var(--muted);
+}
+
+.give-receipt-row strong {
+  color: var(--ink);
+  font-weight: 600;
+  text-align: right;
+}
+
+.give-receipt-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 16px;
+}
+
+.give-receipt-total-val {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+}
+
+.give-verse-clean {
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.give-verse-clean p {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+.give-verse-clean cite {
+  font-style: normal;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.give-trust-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.give-trust-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Section 2: Stewardship Band */
+.give-section {
+  padding: 84px 0;
+}
+
+.give-section-linen {
+  background: var(--bg-lowest);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.give-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.give-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--navy-deep);
+  margin-top: 6px;
+}
+
+.give-unified-bar {
+  display: flex;
+  height: 14px;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  gap: 3px;
+  margin-bottom: 32px;
+  background: var(--surface);
+  padding: 2px;
+  border: 1px solid var(--border);
+}
+
+.give-unified-seg {
+  height: 100%;
+  border-radius: var(--radius-pill);
+}
+
+.give-steward-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.give-steward-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px 22px;
+  box-shadow: var(--shadow-xs);
+}
+
+.give-steward-pct {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.give-steward-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Section 3: Other Ways to Give */
+.give-ways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.give-way-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s ease;
+}
+
+.give-way-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.give-way-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(26, 54, 104, 0.08);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+/* Section 4: Two-Column FAQ */
+.give-faq-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.give-help-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+}
+
+.give-faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.give-faq-trigger {
+  width: 100%;
+  padding: 20px 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--navy-deep);
+}
+
+.give-faq-answer {
+  padding-bottom: 20px;
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+@media (max-width: 960px) {
+  .give-card-shell {
+    grid-template-columns: 1fr;
+  }
+  .give-summary-pane {
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+  .give-steward-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .give-ways-grid,
+  .give-faq-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .give-form-pane,
+  .give-summary-pane {
+    padding: 28px 22px;
+  }
+  .give-chips-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .give-steward-grid {
+    grid-template-columns: 1fr;
+  }
+}
